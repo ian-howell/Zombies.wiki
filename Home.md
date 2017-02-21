@@ -4,4 +4,4 @@ Zombies is an arcade-like top-down survival game featuring fast-paced action and
 
 ![](http://i.imgur.com/DMctP0b.gif)
 
-The previous Zombies project was written nearly 2 years ago. The code is saved locally on my PC, but it is broken and ugly. This project is designed to make incremental steps toward a more readable, more elegant copy of the original project.
+The project is built using the gaming library Allegro 4. This was my first personal project exploring the realm of the object-oriented paradigm. Each moving entity is its own object, all deriving from an abstract class, Entity. The zombies and bullets are each kept in a linked list. This way, I can traverse the list, checking if there was any collisions, and if there _were_ collisions, I can immediately remove those entities from their corresponding lists in constant time.
